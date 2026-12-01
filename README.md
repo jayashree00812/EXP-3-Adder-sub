@@ -76,7 +76,7 @@ module tb3;
         #10 $finish;
     end
 endmodule
-
+```
 ### Truth Table
 
 
